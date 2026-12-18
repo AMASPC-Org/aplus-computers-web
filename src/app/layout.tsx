@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS.canonicalUrl),
   title: 'A+ Computers Olympia | Free Electronics Recycling & Computer Repair',
   description:
-    'Free local e-waste & electronics recycling in Olympia, WA. Washington State E-Cycle Partner with 100% data destruction guaranteed. Expert computer repair and quality refurbished sales.',
+    'Free local e-waste & electronics recycling in Olympia, WA. Washington State E-Cycle Partner offering expert computer repair and quality refurbished sales.',
   keywords: [
     'Olympia electronics recycling',
     'free computer recycling Olympia',
@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     'refurbished laptops Olympia',
     'laptop repair Pacific Ave Olympia',
     'electronics drop off Olympia',
-    'data destruction Olympia',
     'A+ Computers Olympia',
   ],
   alternates: {
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'A+ Computers Olympia | Free Local E-Recycling & Computer Repair',
     description:
-      'Received our postcard? Drop off your e-waste & electronics with us today! Washington State E-Cycle Partner, 100% Data Destruction Guaranteed. 2724 Pacific Ave SE, Olympia, WA.',
+      'Received our postcard? Drop off your e-waste & electronics with us today! Washington State E-Cycle Partner. 2724 Pacific Ave SE, Olympia, WA.',
     url: BUSINESS.canonicalUrl,
     siteName: BUSINESS.name,
     locale: 'en_US',
@@ -93,7 +92,7 @@ export default function RootLayout({
         image: `${BUSINESS.canonicalUrl}/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png`,
         logo: `${BUSINESS.canonicalUrl}/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png`,
         description:
-          'Free local electronics recycling, e-waste drop-off, PC repair, and refurbished sales in Olympia, WA. Washington State E-Cycle Partner with guaranteed data destruction.',
+          'Free local electronics recycling, e-waste drop-off, PC repair, and refurbished sales in Olympia, WA. Washington State E-Cycle Partner.',
         address: {
           '@type': 'PostalAddress',
           streetAddress: BUSINESS.streetAddress,
@@ -137,14 +136,6 @@ export default function RootLayout({
             },
             price: '0',
             priceCurrency: 'USD',
-          },
-          {
-            '@type': 'Offer',
-            itemOffered: {
-              '@type': 'Service',
-              name: '100% Data Destruction Guaranteed',
-              description: 'Secure sanitization and physical destruction of hard drives and digital media.',
-            },
           },
         ],
       },

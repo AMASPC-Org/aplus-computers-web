@@ -81,7 +81,6 @@ export const BUSINESS = {
   // Trust Bullets
   trustBullets: [
     'Washington State E-Cycle Partner',
-    '100% Data Destruction Guaranteed',
   ],
 
   // Accepted Electronics
@@ -146,7 +145,7 @@ export const BUSINESS = {
     {
       question: 'How do you protect private data on recycled computers and hard drives?',
       answer:
-        'We provide 100% Data Destruction Guaranteed. Hard drives and digital storage media are securely erased or physically destroyed in compliance with industry sanitization standards to ensure your sensitive information is never recoverable.',
+        'Customers should back up and wipe or remove personal data from hard drives and devices before dropping them off. If you have questions about data handling before recycling, call (360) 754-1311 or ask our staff at drop-off.',
     },
     {
       question: 'Where can I drop off e-waste in Olympia and do I need an appointment?',

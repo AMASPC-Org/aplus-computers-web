@@ -1,4 +1,4 @@
-﻿export const PRIVACY_POLICY = {
+export const PRIVACY_POLICY = {
   title: 'Privacy Policy',
   effectiveDate: 'October 20, 2026',
   sections: [
@@ -7,8 +7,8 @@
       body: 'When you use the "Get in Touch" contact form on apluscomputerrecycle.com, we collect only the information you voluntarily provide: your name, email address, optional phone number, and message content. We use this information strictly to respond to your recycling, repair, or refurbished computer inquiry.',
     },
     {
-      heading: '2. 100% Data Destruction on Recycled Electronics',
-      body: 'Protecting your personal and business data on dropped-off electronics is our highest priority. Every computer, laptop, hard drive, solid-state drive (SSD), cell phone, or tablet surrendered to A+ Computers Olympia undergoes strict software sanitization or physical destruction so that personal files can never be accessed or recovered.',
+      heading: '2. Data on Recycled Electronics',
+      body: 'Customers are responsible for backing up and removing or wiping personal files, accounts, and passwords from computers, laptops, hard drives, SSDs, cell phones, and tablets before dropping them off for recycling. Please ask our staff at drop-off if you have questions about device handling before surrendering your equipment.',
     },
     {
       heading: '3. How We Store & Protect Your Information',
@@ -34,8 +34,8 @@ export const TERMS_OF_SERVICE = {
       body: 'As an authorized Washington State E-Cycle Partner, A+ Computers Olympia accepts qualifying electronic waste—including computers, laptops, monitors, cell phones, tablets, printers, and accessories—during posted drop-off hours (Tuesday – Friday, 2:00 PM – 5:00 PM). By dropping off equipment for recycling, you confirm that you are the rightful owner (or authorized agent) of the items and permanently transfer ownership of the surrendered hardware to A+ Computers Olympia upon drop-off.',
     },
     {
-      heading: '2. Data Destruction & Customer Backup Responsibility',
-      body: 'All storage media dropped off for e-recycling is permanently sanitized or physically destroyed. Once an item is surrendered for recycling, data recovery is impossible. Customers are solely responsible for backing up any personal files, photos, or records prior to dropping off devices.',
+      heading: '2. Customer Backup & Data Removal Responsibility',
+      body: 'Customers are solely responsible for backing up and removing or wiping any personal files, photos, accounts, or records prior to dropping off devices for recycling. Once an item is surrendered for recycling, it may not be retrievable.',
     },
     {
       heading: '3. Unaccepted & Hazardous Materials',
@@ -47,7 +47,7 @@ export const TERMS_OF_SERVICE = {
     },
     {
       heading: '5. Limitation of Liability',
-      body: 'This website is provided "as is" for informational and customer communication purposes. A+ Computers Olympia shall not be liable for any indirect or incidental damages arising from the use of this website or the irreversible destruction of data on devices voluntarily surrendered for recycling.',
+      body: 'This website is provided "as is" for informational and customer communication purposes. A+ Computers Olympia shall not be liable for any indirect or incidental damages arising from the use of this website or any loss or exposure of data left on devices voluntarily surrendered for recycling.',
     },
   ],
 };
