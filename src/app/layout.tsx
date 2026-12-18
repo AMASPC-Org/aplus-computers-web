@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import './globals.css';
 import { BUSINESS } from '@/data/business';
 
@@ -177,7 +177,7 @@ export default function RootLayout({
             {
               '@type': 'Offer',
               itemOffered: {
-                '@type': 'Product',
+                '@type': 'Service',
                 name: 'Refurbished Computers and Laptops',
                 description: 'Quality, affordable, inspected used laptops and desktop systems.',
               },
