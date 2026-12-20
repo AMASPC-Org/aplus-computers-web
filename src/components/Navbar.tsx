@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
@@ -45,7 +45,11 @@ export default function Navbar() {
 
         {/* Center: Official Logo */}
         <div className="flex-1 flex justify-center items-center px-2">
-          <a
+                                                    
+                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
+                Electronics Recycling Guide
+              </a>
+              <a
             href="#"
             className="flex items-center justify-center py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-green-600 rounded"
             aria-label="A+ Computers Olympia Home"
@@ -88,28 +92,44 @@ export default function Navbar() {
                 Quick Navigation
               </p>
               <nav className="flex flex-col space-y-1">
-                <a
+                                                          
+                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
+                Electronics Recycling Guide
+              </a>
+              <a
                   href="#what-we-accept"
                   onClick={closeMenu}
                   className="px-3 py-2.5 text-base sm:text-sm font-semibold text-slate-800 hover:bg-slate-100 hover:text-green-700 rounded-lg transition"
                 >
                   What We Accept
                 </a>
-                <a
+                                                          
+                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
+                Electronics Recycling Guide
+              </a>
+              <a
                   href="#sales-services"
                   onClick={closeMenu}
                   className="px-3 py-2.5 text-base sm:text-sm font-semibold text-slate-800 hover:bg-slate-100 hover:text-green-700 rounded-lg transition"
                 >
                   Sales &amp; Services
                 </a>
-                <a
+                                                          
+                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
+                Electronics Recycling Guide
+              </a>
+              <a
                   href="#location-hours"
                   onClick={closeMenu}
                   className="px-3 py-2.5 text-base sm:text-sm font-semibold text-slate-800 hover:bg-slate-100 hover:text-green-700 rounded-lg transition"
                 >
                   Location &amp; Hours
                 </a>
-                <a
+                                                          
+                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
+                Electronics Recycling Guide
+              </a>
+              <a
                   href="#contact"
                   onClick={closeMenu}
                   className="px-3 py-2.5 text-base sm:text-sm font-semibold text-slate-800 hover:bg-slate-100 hover:text-green-700 rounded-lg transition"
@@ -144,3 +164,6 @@ export default function Navbar() {
     </header>
   );
 }
+
+
+

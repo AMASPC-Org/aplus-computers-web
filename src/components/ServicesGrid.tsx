@@ -45,6 +45,9 @@ export default function ServicesGrid() {
               </div>
               <h3 className="text-base sm:text-lg font-bold text-slate-900 leading-snug">
                 {item.title}
+          {(item.title === 'Cell Phones & Tablets' || item.title === 'Printers & Accessories') && (
+            <p className="text-xs text-amber-700 mt-1 font-medium">Call first</p>
+          )}
               </h3>
             </div>
           ))}
@@ -53,3 +56,5 @@ export default function ServicesGrid() {
     </section>
   );
 }
+
+

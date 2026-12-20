@@ -13,6 +13,7 @@ export default function HomePage() {
 
       {/* Main Single-Page Sections matching Mockup */}
       <main className="flex-1">
+      
         {/* 2. Hero Section */}
         <Hero />
 
@@ -31,3 +32,6 @@ export default function HomePage() {
     </div>
   );
 }
+
+
+

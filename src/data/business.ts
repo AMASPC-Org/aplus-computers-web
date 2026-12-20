@@ -96,7 +96,7 @@ export const BUSINESS = {
       id: 'phones-tablets',
       title: 'Cell Phones & Tablets',
       iconName: 'Smartphone',
-      description: 'Smartphones, iPhones, Androids, iPads, tablets, and e-readers in any condition.',
+      description: 'Call first — phones and tablets are outside free E-Cycle coverage. Ask A+ about acceptance and any fees.',
       examples: ['iPhones & Androids', 'iPads & Tablets', 'E-readers', 'Chargers & Docks'],
     },
     {
@@ -110,7 +110,7 @@ export const BUSINESS = {
       id: 'printers-accessories',
       title: 'Printers & Accessories',
       iconName: 'Printer',
-      description: 'Printers, scanners, keyboards, mice, cords, cables, and external hardware.',
+      description: 'Call first — printers and accessories are outside free E-Cycle coverage. Confirm with A+ before bringing them.',
       examples: ['Printers & Scanners', 'Keyboards & Mice', 'Cords & Cables', 'Power Supplies'],
     },
   ] as AcceptedItem[],
@@ -161,3 +161,5 @@ export const BUSINESS = {
 
   copyrightYear: '2028',
 };
+
+

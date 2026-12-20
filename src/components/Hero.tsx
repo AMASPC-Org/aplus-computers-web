@@ -29,7 +29,7 @@ export default function Hero() {
           <li className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-green-600 inline-block shrink-0" />
             <span className="text-slate-900 underline decoration-green-600/50 decoration-2 underline-offset-4">
-              Washington State E-Cycle Partner
+              Washington State E-Cycle Partner • Serving Olympia, Lacey, Tumwater & Thurston County
             </span>
           </li>
         </ul>
@@ -53,3 +53,4 @@ export default function Hero() {
     </section>
   );
 }
+
