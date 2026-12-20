@@ -18,7 +18,7 @@
         ]
       },
       {
-        "source": "**/*.html",
+        "source": "**",
         "headers": [
           {
             "value": "public, max-age=0, must-revalidate",
