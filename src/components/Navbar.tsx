@@ -45,10 +45,6 @@ export default function Navbar() {
 
         {/* Center: Official Logo */}
         <div className="flex-1 flex justify-center items-center px-2">
-                                                    
-                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
-                Electronics Recycling Guide
-              </a>
               <a
             href="#"
             className="flex items-center justify-center py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-green-600 rounded"
@@ -92,10 +88,6 @@ export default function Navbar() {
                 Quick Navigation
               </p>
               <nav className="flex flex-col space-y-1">
-                                                          
-                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
-                Electronics Recycling Guide
-              </a>
               <a
                   href="#what-we-accept"
                   onClick={closeMenu}
@@ -103,10 +95,6 @@ export default function Navbar() {
                 >
                   What We Accept
                 </a>
-                                                          
-                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
-                Electronics Recycling Guide
-              </a>
               <a
                   href="#sales-services"
                   onClick={closeMenu}
@@ -114,10 +102,6 @@ export default function Navbar() {
                 >
                   Sales &amp; Services
                 </a>
-                                                          
-                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
-                Electronics Recycling Guide
-              </a>
               <a
                   href="#location-hours"
                   onClick={closeMenu}
@@ -125,10 +109,6 @@ export default function Navbar() {
                 >
                   Location &amp; Hours
                 </a>
-                                                          
-                            <a href="/electronics-recycling" className="block px-4 py-3 text-base hover:bg-slate-50 border-b border-slate-100">
-                Electronics Recycling Guide
-              </a>
               <a
                   href="#contact"
                   onClick={closeMenu}
