@@ -4,7 +4,7 @@ export const PRIVACY_POLICY = {
   sections: [
     {
       heading: '1. Information We Collect',
-      body: 'When you use the "Get in Touch" contact form on apluscomputerrecycle.com, we collect only the information you voluntarily provide: your name, email address, optional phone number, and message content. We use this information strictly to respond to your recycling, repair, or refurbished computer inquiry.',
+      body: 'When you contact A+ Computers Olympia by phone or email, you may voluntarily provide your name, email address, phone number, and message content. We use this information strictly to respond to your recycling, repair, or refurbished computer inquiry.',
     },
     {
       heading: '2. Data on Recycled Electronics',
@@ -12,7 +12,7 @@ export const PRIVACY_POLICY = {
     },
     {
       heading: '3. How We Store & Protect Your Information',
-      body: 'Website contact inquiries are transmitted over encrypted HTTPS connections and stored in a secured Google Cloud Firestore database restricted exclusively to authorized A+ Computers Olympia staff. We never sell, rent, trade, or share your contact details with third-party marketers or data brokers.',
+      body: 'This website provides direct phone and email links. Email inquiries are handled through our business email inbox, and phone inquiries through our business phone service. The website does not store inquiry submissions. We never sell, rent, trade, or share your contact details with third-party marketers or data brokers.',
     },
     {
       heading: '4. Cookies & Analytics',
@@ -20,7 +20,7 @@ export const PRIVACY_POLICY = {
     },
     {
       heading: '5. Your Rights & Contact Information',
-      body: 'You may request the deletion of any contact form message you have sent us at any time. For privacy questions or requests, contact A+ Computers Olympia at (360) 754-1311, email apluscomputersolympia@gmail.com, or visit us at 2724 Pacific Ave SE, Olympia, WA 98501 during regular shop hours (Tuesday – Friday, 2:00 PM – 5:00 PM).',
+      body: 'You may contact us to request deletion of personal information you have provided to us directly. For privacy questions or requests, contact A+ Computers Olympia at (360) 754-1311, email apluscomputersolympia@gmail.com, or visit us at 2724 Pacific Ave SE, Olympia, WA 98501 during regular shop hours (Tuesday – Friday, 2:00 PM – 5:00 PM).',
     },
   ],
 };
