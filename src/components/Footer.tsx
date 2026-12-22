@@ -124,20 +124,28 @@ export default function Footer() {
         {/* Bottom Bar: Interactive Modal Triggers for Privacy & Terms */}
         <div className="pt-8 flex flex-col items-start lg:flex-row lg:items-center lg:justify-between gap-4 text-xs text-slate-400">
           <div className="flex items-center gap-6">
-            <button
-              type="button"
-              onClick={() => setActiveModal('privacy')}
+            <a
+              href="/privacy"
+              onClick={(event) => {
+                if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                setActiveModal('privacy');
+              }}
               className="hover:text-white underline underline-offset-4 transition py-1.5 cursor-pointer"
             >
               Privacy Policy
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveModal('terms')}
+            </a>
+            <a
+              href="/terms"
+              onClick={(event) => {
+                if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                setActiveModal('terms');
+              }}
               className="hover:text-white underline underline-offset-4 transition py-1.5 cursor-pointer"
             >
               Terms of Service
-            </button>
+            </a>
           </div>
 
           <p>&copy; 2026 {BUSINESS.shortName}. All rights reserved.</p>

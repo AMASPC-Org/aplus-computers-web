@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   "alternates": {
     "canonical": "/qr"
   },
+  "robots": {
+    "index": false,
+    "follow": true,
+    "googleBot": {
+      "index": false,
+      "follow": true
+    }
+  },
   "openGraph": {
     "title": "A+ Computer Recycle QR Resources | A+ Computers Olympia",
     "description": "A+ Computer Recycle QR artwork and resources.",
