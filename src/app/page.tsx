@@ -4,6 +4,7 @@ import ServicesGrid from '@/components/ServicesGrid';
 import SalesServiceSection from '@/components/SalesServiceSection';
 import LocationHoursSection from '@/components/LocationHoursSection';
 import Footer from '@/components/Footer';
+import FaqAccordion from '@/components/FaqAccordion';
 
 export default function HomePage() {
   return (
@@ -13,6 +14,7 @@ export default function HomePage() {
 
       {/* Main Single-Page Sections matching Mockup */}
       <main className="flex-1">
+      
         {/* 2. Hero Section */}
         <Hero />
 
@@ -24,6 +26,7 @@ export default function HomePage() {
 
         {/* 5. Location & Hours High-Contrast Dark Card */}
         <LocationHoursSection />
+        <FaqAccordion />
       </main>
 
       {/* 6. Dark Slate Footer & Contact Form */}
@@ -31,3 +34,6 @@ export default function HomePage() {
     </div>
   );
 }
+
+
+

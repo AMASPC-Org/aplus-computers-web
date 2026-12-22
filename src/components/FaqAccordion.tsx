@@ -1,57 +1,36 @@
-'use client';
-
-import React, { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
 import { BUSINESS } from '@/data/business';
 
 export default function FaqAccordion() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
-
-  const toggle = (index: number) => {
-    setOpenIndex(openIndex === index ? null : index);
+  const faq = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: BUSINESS.faqs.map(item => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
   };
 
   return (
-    <section className="py-12 px-4 sm:px-6">
+    <section id="faq" className="py-12 px-4 sm:px-6">
+      <script type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />
       <div className="max-w-3xl mx-auto">
-        <div className="text-center mb-8">
-          <p className="text-xs sm:text-sm font-bold uppercase tracking-widest text-slate-500 mb-1">
-            COMMON QUESTIONS
-          </p>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-            Frequently Asked Questions
-          </h2>
-        </div>
-
+        <h2 className="text-center text-2xl sm:text-3xl font-extrabold text-slate-900 mb-8">
+          Frequently Asked Questions
+        </h2>
         <div className="space-y-3">
-          {BUSINESS.faqs.map((faq, index) => {
-            const isOpen = openIndex === index;
-            return (
-              <div
-                key={index}
-                className="bg-white rounded-xl border border-slate-200/90 overflow-hidden shadow-xs transition"
-              >
-                <button
-                  type="button"
-                  onClick={() => toggle(index)}
-                  className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-semibold text-slate-900 hover:text-green-700 transition"
-                  aria-expanded={isOpen}
-                >
-                  <span className="text-sm sm:text-base">{faq.question}</span>
-                  <ChevronDown
-                    className={`w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0 ${
-                      isOpen ? 'rotate-180 text-green-700' : ''
-                    }`}
-                  />
-                </button>
-                {isOpen && (
-                  <div className="px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-                    {faq.answer}
-                  </div>
-                )}
-              </div>
-            );
-          })}
+          {BUSINESS.faqs.map(item => (
+            <details key={item.question}
+              className="bg-white rounded-xl border border-slate-200 px-5 py-4 shadow-xs">
+              <summary className="cursor-pointer font-semibold text-slate-900 focus-visible:ring-2 focus-visible:ring-green-600">
+                {item.question}
+              </summary>
+              <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+                {item.answer}
+              </p>
+            </details>
+          ))}
         </div>
       </div>
     </section>

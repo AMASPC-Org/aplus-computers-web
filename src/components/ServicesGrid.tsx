@@ -21,16 +21,16 @@ export default function ServicesGrid() {
   };
 
   return (
-    <section id="what-we-accept" className="py-12 sm:py-16 px-4 sm:px-6 scroll-mt-24">
+    <section id="what-we-accept" className="pt-8 pb-12 sm:pt-10 sm:pb-16 px-4 sm:px-6 scroll-mt-24">
       <div className="max-w-5xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-8 sm:mb-12">
-          <p className="text-xs sm:text-sm font-bold uppercase tracking-widest text-slate-500 mb-1.5">
-            SERVICES GRID
-          </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             What We Accept
           </h2>
+          <p className="mt-3 max-w-2xl mx-auto text-sm sm:text-base text-slate-600">
+            {BUSINESS.freeDropOffDescription}
+          </p>
         </div>
 
         {/* 4-Card Minimalist Icon Grid matching mockup */}
@@ -45,6 +45,7 @@ export default function ServicesGrid() {
               </div>
               <h3 className="text-base sm:text-lg font-bold text-slate-900 leading-snug">
                 {item.title}
+
               </h3>
             </div>
           ))}
@@ -53,3 +54,5 @@ export default function ServicesGrid() {
     </section>
   );
 }
+
+

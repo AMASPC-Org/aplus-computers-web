@@ -1,6 +1,8 @@
 {
   "name": "A+ Computers Olympia - Free Electronics Recycling",
-  "description": "Free local electronics recycling, computer repair, and refurbished sales in Olympia, WA. Washington State E-Cycle partner with 100% data destruction guaranteed.",
+  "description": "Free local electronics recycling, computer repair, and refurbished sales in Olympia, WA. Washington State E-Cycle partner.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
@@ -44,19 +44,19 @@ export default function Navbar() {
         </div>
 
         {/* Center: Official Logo */}
-        <div className="flex-1 flex justify-center items-center px-2">
-          <a
+        <div className="min-w-0 flex-1 flex justify-center items-center px-2">
+              <a
             href="#"
             className="flex items-center justify-center py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-green-600 rounded"
             aria-label="A+ Computers Olympia Home"
           >
             <Image
-              src="/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png"
-              alt="A+ Computers Olympia"
-              width={260}
-              height={43}
+              src="/assets/brand/aplus-computer-recycle/aplus-evolution-header.svg"
+              alt="A+ Computer Recycle Olympia"
+              width={340}
+              height={59}
               priority
-              className="h-9 sm:h-12 md:h-14 w-auto object-contain"
+              className="w-full max-w-[340px] h-auto max-h-14 object-contain"
             />
           </a>
         </div>
@@ -88,28 +88,28 @@ export default function Navbar() {
                 Quick Navigation
               </p>
               <nav className="flex flex-col space-y-1">
-                <a
+              <a
                   href="#what-we-accept"
                   onClick={closeMenu}
                   className="px-3 py-2.5 text-base sm:text-sm font-semibold text-slate-800 hover:bg-slate-100 hover:text-green-700 rounded-lg transition"
                 >
                   What We Accept
                 </a>
-                <a
+              <a
                   href="#sales-services"
                   onClick={closeMenu}
                   className="px-3 py-2.5 text-base sm:text-sm font-semibold text-slate-800 hover:bg-slate-100 hover:text-green-700 rounded-lg transition"
                 >
                   Sales &amp; Services
                 </a>
-                <a
+              <a
                   href="#location-hours"
                   onClick={closeMenu}
                   className="px-3 py-2.5 text-base sm:text-sm font-semibold text-slate-800 hover:bg-slate-100 hover:text-green-700 rounded-lg transition"
                 >
                   Location &amp; Hours
                 </a>
-                <a
+              <a
                   href="#contact"
                   onClick={closeMenu}
                   className="px-3 py-2.5 text-base sm:text-sm font-semibold text-slate-800 hover:bg-slate-100 hover:text-green-700 rounded-lg transition"
@@ -144,3 +144,6 @@ export default function Navbar() {
     </header>
   );
 }
+
+
+
