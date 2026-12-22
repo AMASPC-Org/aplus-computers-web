@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import Link from 'next/link';
 import { BUSINESS } from '@/data/business';
 
@@ -20,6 +20,7 @@ export default function QrDownloadPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Black Print QR */}
             <div className="border border-slate-200 rounded-2xl p-6 flex flex-col items-center text-center bg-slate-50/50">
+              {/* eslint-disable-next-line @next/next/no-img-element -- Preserve original QR print artwork in the static export. */}
               <img
                 src="/qr/APlus-QR-Print-Black-Vector.svg"
                 alt="A+ Computers Olympia Black Print QR Code"
@@ -47,6 +48,7 @@ export default function QrDownloadPage() {
 
             {/* Eco-Green Print QR */}
             <div className="border border-slate-200 rounded-2xl p-6 flex flex-col items-center text-center bg-slate-50/50">
+              {/* eslint-disable-next-line @next/next/no-img-element -- Preserve original QR print artwork in the static export. */}
               <img
                 src="/qr/APlus-QR-Print-EcoGreen-Vector.svg"
                 alt="A+ Computers Olympia Eco-Green Print QR Code"
