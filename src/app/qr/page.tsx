@@ -1,3 +1,33 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  "title": "A+ Computer Recycle QR Resources | A+ Computers Olympia",
+  "description": "A+ Computer Recycle QR artwork and resources.",
+  "alternates": {
+    "canonical": "/qr"
+  },
+  "openGraph": {
+    "title": "A+ Computer Recycle QR Resources | A+ Computers Olympia",
+    "description": "A+ Computer Recycle QR artwork and resources.",
+    "url": "/qr",
+    "images": [
+      {
+        "url": "/assets/brand/aplus-computer-recycle/aplus-og-1200x630.png",
+        "width": 1200,
+        "height": 630
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "A+ Computer Recycle QR Resources | A+ Computers Olympia",
+    "description": "A+ Computer Recycle QR artwork and resources.",
+    "images": [
+      "/assets/brand/aplus-computer-recycle/aplus-og-1200x630.png"
+    ]
+  }
+};
+
 import React from 'react';
 import Link from 'next/link';
 import { BUSINESS } from '@/data/business';

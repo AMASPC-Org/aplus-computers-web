@@ -7,10 +7,10 @@ export default function NotFound() {
     <div className="min-h-screen flex flex-col items-center justify-center p-6 text-center bg-slate-50 text-slate-900 font-sans">
       <div className="mb-6">
         <Image
-          src="/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png"
-          alt="A+ Computers Olympia"
-          width={240}
-          height={40}
+          src="/assets/brand/aplus-computer-recycle/aplus-evolution-header.svg"
+          alt="A+ Computer Recycle Olympia"
+          width={260}
+          height={46}
           className="h-10 w-auto object-contain mx-auto"
         />
       </div>

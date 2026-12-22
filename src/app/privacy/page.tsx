@@ -1,4 +1,34 @@
-﻿import React from 'react';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  "title": "Privacy Policy | A+ Computers Olympia",
+  "description": "Privacy information for A+ Computers Olympia.",
+  "alternates": {
+    "canonical": "/privacy"
+  },
+  "openGraph": {
+    "title": "Privacy Policy | A+ Computers Olympia",
+    "description": "Privacy information for A+ Computers Olympia.",
+    "url": "/privacy",
+    "images": [
+      {
+        "url": "/assets/brand/aplus-computer-recycle/aplus-og-1200x630.png",
+        "width": 1200,
+        "height": 630
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Privacy Policy | A+ Computers Olympia",
+    "description": "Privacy information for A+ Computers Olympia.",
+    "images": [
+      "/assets/brand/aplus-computer-recycle/aplus-og-1200x630.png"
+    ]
+  }
+};
+
+import React from 'react';
 import Link from 'next/link';
 import { PRIVACY_POLICY } from '@/data/legal';
 import { BUSINESS } from '@/data/business';

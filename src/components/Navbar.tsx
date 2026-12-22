@@ -44,19 +44,19 @@ export default function Navbar() {
         </div>
 
         {/* Center: Official Logo */}
-        <div className="flex-1 flex justify-center items-center px-2">
+        <div className="min-w-0 flex-1 flex justify-center items-center px-2">
               <a
             href="#"
             className="flex items-center justify-center py-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-green-600 rounded"
             aria-label="A+ Computers Olympia Home"
           >
             <Image
-              src="/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png"
-              alt="A+ Computers Olympia"
-              width={260}
-              height={43}
+              src="/assets/brand/aplus-computer-recycle/aplus-evolution-header.svg"
+              alt="A+ Computer Recycle Olympia"
+              width={340}
+              height={59}
               priority
-              className="h-9 sm:h-12 md:h-14 w-auto object-contain"
+              className="w-full max-w-[340px] h-auto max-h-14 object-contain"
             />
           </a>
         </div>

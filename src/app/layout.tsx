@@ -4,7 +4,7 @@ import { BUSINESS } from '@/data/business';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS.canonicalUrl),
-  title: 'A+ Computers Olympia | Free Electronics Recycling & Computer Repair',
+  title: 'A+ Computer Recycle Olympia | Free Electronics Recycling',
   description:
     'Free local e-waste & electronics recycling in Olympia, WA. Washington State E-Cycle Partner offering expert computer repair and quality refurbished sales.',
   keywords: [
@@ -30,28 +30,28 @@ export const metadata: Metadata = {
     email: true,
   },
   openGraph: {
-    title: 'A+ Computers Olympia | Free Local E-Recycling & Computer Repair',
+    title: 'A+ Computer Recycle Olympia | Recycling, Sales & Repair',
     description:
       'Received our postcard? Drop off your e-waste & electronics with us today! Washington State E-Cycle Partner. 2724 Pacific Ave SE, Olympia, WA.',
     url: BUSINESS.canonicalUrl,
-    siteName: BUSINESS.name,
+    siteName: BUSINESS.brandName,
     locale: 'en_US',
     type: 'website',
     images: [
       {
-        url: '/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png',
+        url: '/assets/brand/aplus-computer-recycle/aplus-og-1200x630.png',
         width: 1200,
         height: 630,
-        alt: 'A+ Computers Olympia - Free Local E-Recycling and Repair',
+        alt: 'A+ Computer Recycle Olympia - Free Local E-Recycling',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'A+ Computers Olympia | Free Local E-Recycling',
+    title: 'A+ Computer Recycle Olympia',
     description:
       'Free electronics recycling in Olympia, WA. Drop off computers, laptops, phones, monitors & printers. Easy drop-off: Pull up & unload.',
-    images: ['/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png'],
+    images: ['/assets/brand/aplus-computer-recycle/aplus-og-1200x630.png'],
   },
   robots: {
     index: true,
@@ -79,114 +79,51 @@ export default function RootLayout({
 }) {
   const jsonLdGraph = {
     '@context': 'https://schema.org',
-    '@graph': [
+    '@type': ['LocalBusiness', 'ComputerStore'],
+    '@id': BUSINESS.canonicalUrl + '/#recycling-center',
+    name: BUSINESS.name,
+    alternateName: BUSINESS.brandName,
+    legalName: BUSINESS.legalName,
+    url: BUSINESS.canonicalUrl,
+    telephone: BUSINESS.phoneRaw,
+    email: BUSINESS.email,
+    logo: BUSINESS.canonicalUrl + '/assets/brand/aplus-computer-recycle/aplus-evolution-header.svg',
+    image: BUSINESS.canonicalUrl + '/assets/brand/aplus-computer-recycle/aplus-og-1200x630.png',
+    description: 'Free electronics recycling, computer repair and refurbished computer sales in Olympia, Washington.',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: BUSINESS.streetAddress,
+      addressLocality: BUSINESS.addressLocality,
+      addressRegion: BUSINESS.addressRegion,
+      postalCode: BUSINESS.postalCode,
+      addressCountry: BUSINESS.addressCountry,
+    },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: BUSINESS.geo.latitude,
+      longitude: BUSINESS.geo.longitude,
+    },
+    hasMap: BUSINESS.googleMapsDirectionsUrl,
+    openingHoursSpecification: BUSINESS.openingHoursSpecification,
+    areaServed: ['Olympia, WA', 'Lacey, WA', 'Tumwater, WA', 'Thurston County, WA'],
+    makesOffer: [
       {
-        '@type': ['RecyclingCenter', 'LocalBusiness'],
-        '@id': `${BUSINESS.canonicalUrl}/#recycling-center`,
-        name: BUSINESS.name,
-        legalName: BUSINESS.legalName,
-        url: BUSINESS.canonicalUrl,
-        telephone: BUSINESS.phoneRaw,
-        email: BUSINESS.email,
-        priceRange: '$0 (Free Recycling)',
-        image: `${BUSINESS.canonicalUrl}/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png`,
-        logo: `${BUSINESS.canonicalUrl}/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png`,
-        description:
-          'Free local electronics recycling, e-waste drop-off, PC repair, and refurbished sales in Olympia, WA. Washington State E-Cycle Partner.',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: BUSINESS.streetAddress,
-          addressLocality: BUSINESS.addressLocality,
-          addressRegion: BUSINESS.addressRegion,
-          postalCode: BUSINESS.postalCode,
-          addressCountry: BUSINESS.addressCountry,
-        },
-        geo: {
-          '@type': 'GeoCoordinates',
-          latitude: BUSINESS.geo.latitude,
-          longitude: BUSINESS.geo.longitude,
-        },
-        hasMap: BUSINESS.googleMapsDirectionsUrl,
-        openingHoursSpecification: BUSINESS.openingHoursSpecification,
-        areaServed: [
-          {
-            '@type': 'AdministrativeArea',
-            name: 'Olympia, WA',
-          },
-          {
-            '@type': 'AdministrativeArea',
-            name: 'Lacey, WA',
-          },
-          {
-            '@type': 'AdministrativeArea',
-            name: 'Tumwater, WA',
-          },
-          {
-            '@type': 'AdministrativeArea',
-            name: 'Thurston County, WA',
-          },
-        ],
-        makesOffer: [
-          {
-            '@type': 'Offer',
-            itemOffered: {
-              '@type': 'Service',
-              name: 'Free Electronics Recycling',
-              description: 'Free drop-off e-waste recycling for computers, laptops, tablets, phones, and monitors as a Washington State E-Cycle Partner.',
-            },
-            price: '0',
-            priceCurrency: 'USD',
-          },
-        ],
-      },
-      {
-        '@type': 'ComputerStore',
-        '@id': `${BUSINESS.canonicalUrl}/#computer-store`,
-        name: `${BUSINESS.name} Sales & Repair`,
-        url: BUSINESS.canonicalUrl,
-        telephone: BUSINESS.phoneRaw,
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: BUSINESS.streetAddress,
-          addressLocality: BUSINESS.addressLocality,
-          addressRegion: BUSINESS.addressRegion,
-          postalCode: BUSINESS.postalCode,
-          addressCountry: BUSINESS.addressCountry,
-        },
-        hasOfferCatalog: {
-          '@type': 'OfferCatalog',
-          name: 'Computer Services & Sales',
-          itemListElement: [
-            {
-              '@type': 'Offer',
-              itemOffered: {
-                '@type': 'Service',
-                name: 'Computer Repair',
-                description: 'Expert diagnosis, hardware upgrades, and screen repairs for laptops and desktops.',
-              },
-            },
-            {
-              '@type': 'Offer',
-              itemOffered: {
-                '@type': 'Service',
-                name: 'Refurbished Computers and Laptops',
-                description: 'Quality, affordable, inspected used laptops and desktop systems.',
-              },
-            },
-          ],
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'Free Electronics Recycling',
+          description: BUSINESS.freeDropOffDescription,
         },
       },
       {
-        '@type': 'FAQPage',
-        '@id': `${BUSINESS.canonicalUrl}/#faq`,
-        mainEntity: BUSINESS.faqs.map((faq) => ({
-          '@type': 'Question',
-          name: faq.question,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: faq.answer,
-          },
-        })),
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', name: 'Computer Repair' },
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', name: 'Refurbished Computer Sales' },
       },
     ],
   };

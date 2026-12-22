@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
-import { Mail, Phone, MapPin, X, ShieldCheck, FileText } from 'lucide-react';
+import { Mail, Phone, MapPin, X, ShieldCheck, FileText, Copy, ChevronDown, ExternalLink } from 'lucide-react';
 import { BUSINESS } from '@/data/business';
 import { PRIVACY_POLICY, TERMS_OF_SERVICE } from '@/data/legal';
 
@@ -40,15 +40,15 @@ export default function Footer() {
   return (
     <footer id="contact" className="bg-[#0b121e] text-slate-300 pt-14 pb-8 sm:pt-20 sm:pb-12 border-t border-slate-800 relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12 pb-12 border-b border-slate-800/80">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12 pb-12 border-b border-slate-800/80">
           <div>
-            <div className="inline-block p-2 rounded-xl bg-white/95 max-w-[240px] shadow-sm">
+            <div className="block w-full max-w-[280px]">
               <Image
-                src="/assets/aistudio/A__Computers_Logo_1200x198_png_01b4d9e2.png"
-                alt="A+ Computers Olympia"
+                src="/assets/brand/aplus-computer-recycle/aplus-evolution-footer.svg"
+                alt="A+ Computer Recycle Olympia"
                 width={240}
-                height={40}
-                className="h-9 w-auto object-contain"
+                height={42}
+                className="w-full h-auto object-contain"
               />
             </div>
           </div>
@@ -63,23 +63,47 @@ export default function Footer() {
                 <Phone className="w-5 h-5 shrink-0" />
                 Call {BUSINESS.phoneDisplay}
               </a>
-              <a
-                href={BUSINESS.emailMailto}
-                className="flex min-h-11 items-center justify-center gap-2 px-3 py-3 rounded-xl border border-emerald-500 text-white font-semibold text-center hover:bg-slate-800 focus-visible:ring-2 focus-visible:ring-emerald-400"
-              >
-                <Mail className="w-5 h-5 shrink-0" />
-                Email A+ Computers
-              </a>
-              <p className="select-text break-all text-slate-300">
-                {BUSINESS.email}
-              </p>
-              <button
-                type="button"
-                onClick={handleCopyEmail}
-                className="min-h-11 rounded-lg border border-slate-600 px-3 py-2 text-sm text-white hover:bg-slate-800 focus-visible:ring-2 focus-visible:ring-emerald-400"
-              >
-                Copy email address
-              </button>
+              <details className="group">
+                <summary className="flex min-h-11 cursor-pointer list-none items-center justify-center gap-2 px-3 py-3 rounded-xl border border-emerald-500 text-white font-semibold text-center hover:bg-slate-800 focus-visible:ring-2 focus-visible:ring-emerald-400 [&::-webkit-details-marker]:hidden">
+                  <Mail className="w-5 h-5 shrink-0" aria-hidden="true" />
+                  Email A+ Computers
+                  <ChevronDown className="w-4 h-4 shrink-0 transition-transform group-open:rotate-180" aria-hidden="true" />
+                </summary>
+
+                <div className="mt-2 space-y-1 rounded-xl border border-slate-700 p-2">
+                  <a
+                    href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(BUSINESS.email)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex min-h-11 items-center justify-between gap-2 rounded-lg px-3 py-2 text-white hover:bg-slate-800 focus-visible:ring-2 focus-visible:ring-emerald-400"
+                  >
+                    Compose in Gmail
+                    <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  </a>
+
+                  <a
+                    href={BUSINESS.emailMailto}
+                    className="flex min-h-11 items-center gap-2 rounded-lg px-3 py-2 text-white hover:bg-slate-800 focus-visible:ring-2 focus-visible:ring-emerald-400"
+                  >
+                    Open my email app
+                  </a>
+                </div>
+              </details>
+
+              <div className="flex items-center gap-1">
+                <p className="min-w-0 select-text break-all text-slate-300">
+                  {BUSINESS.email}
+                </p>
+                <button
+                  type="button"
+                  onClick={handleCopyEmail}
+                  aria-label="Copy email address"
+                  title="Copy email address"
+                  className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white focus-visible:ring-2 focus-visible:ring-emerald-400"
+                >
+                  <Copy className="w-4 h-4" aria-hidden="true" />
+                </button>
+              </div>
               <p role="status" aria-live="polite" className="text-xs text-slate-300">
                 {copyStatus}
               </p>
@@ -98,7 +122,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Interactive Modal Triggers for Privacy & Terms */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div className="pt-8 flex flex-col items-start lg:flex-row lg:items-center lg:justify-between gap-4 text-xs text-slate-400">
           <div className="flex items-center gap-6">
             <button
               type="button"

@@ -19,7 +19,11 @@ export interface FaqItem {
   answer: string;
 }
 
+const FREE_DROP_OFF = 'Computers, laptops, monitors, tablets, cell phones and printers can be dropped off for free. Ask us about other accessories or unusual items.';
+
 export const BUSINESS = {
+  brandName: 'A+ Computer Recycle Olympia',
+  freeDropOffDescription: FREE_DROP_OFF,
   name: 'A+ Computers Olympia',
   shortName: 'A+ Computers',
   legalName: 'A+ Computers Olympia LLC',
@@ -96,7 +100,7 @@ export const BUSINESS = {
       id: 'phones-tablets',
       title: 'Cell Phones & Tablets',
       iconName: 'Smartphone',
-      description: 'Call first — phones and tablets are outside free E-Cycle coverage. Ask A+ about acceptance and any fees.',
+      description: 'Free recycling for cell phones and tablets.',
       examples: ['iPhones & Androids', 'iPads & Tablets', 'E-readers', 'Chargers & Docks'],
     },
     {
@@ -110,7 +114,7 @@ export const BUSINESS = {
       id: 'printers-accessories',
       title: 'Printers & Accessories',
       iconName: 'Printer',
-      description: 'Call first — printers and accessories are outside free E-Cycle coverage. Confirm with A+ before bringing them.',
+      description: 'Printers are accepted for free. Ask us about other accessories.',
       examples: ['Printers & Scanners', 'Keyboards & Mice', 'Cords & Cables', 'Power Supplies'],
     },
   ] as AcceptedItem[],
@@ -140,7 +144,7 @@ export const BUSINESS = {
     {
       question: 'Is electronics recycling really free at A+ Computers in Olympia?',
       answer:
-        'Yes! As an authorized Washington State E-Cycle Partner, standard electronics such as computers, laptops, cell phones, monitors, and tablets are accepted at zero cost for residents and qualifying organizations.',
+        FREE_DROP_OFF + ' A+ is a Washington State E-Cycle Partner and also accepts cell phones and printers for free under its own shop policy.',
     },
     {
       question: 'How do you protect private data on recycled computers and hard drives?',
